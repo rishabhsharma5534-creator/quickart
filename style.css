@@ -1,0 +1,20 @@
+.card-img-top {
+    height: 200px;
+    object-fit: contain;
+    padding: 15px;
+    background-color: #fff;
+}
+
+.card {
+    transition: transform 0.2s;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+#loader {
+    display: block;
+}
